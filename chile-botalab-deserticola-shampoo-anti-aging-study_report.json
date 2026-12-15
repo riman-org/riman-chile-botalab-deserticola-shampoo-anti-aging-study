@@ -861,5 +861,9 @@
       ],
       "conclusion": "Le Shampoing Deserticola de BOTALAB démontre une performance fonctionnelle supérieure en matière de nettoyage et de rétention d'humidité, particulièrement adaptée aux microclimats diversifiés du Chili. Cependant, la pénétration du marché est entravée par un déficit de confiance significatif concernant sa capacité à remplacer les routines établies de rétinol. Avec un NPS de -21.0 et des obstacles élevés liés au prix et à l'incertitude de l'efficacité, la base de consommateurs actuelle considère le produit comme une alternative sûre mais non prouvée. Le succès stratégique dépend de l'exploitation de la forte demande pour la validation dermatologique et les données transparentes de biodisponibilité. En ciblant les segments aisés et informés professionnellement (cliniques B2B, travailleurs de la santé) et en mettant l'accent sur le bénéfice de « réduction de l'irritation » pour les 85.5 % d'utilisateurs nouveaux aux rétinoïdes du cuir chevelu, BOTALAB peut combler le fossé de crédibilité. Les itérations futures devraient envisager des messages localisés spécifiques au climat pour répondre aux préoccupations de texture soulevées dans les régions de haute altitude, assurant que le produit soit perçu non seulement comme un shampoing, mais comme un traitement clinique validé du cuir chevelu."
     }
+  },
+  "dois": {
+    "kaggle": "10.34740/kaggle/dsv/22383536",
+    "huggingface": "10.57967/hf/11688"
   }
 }
